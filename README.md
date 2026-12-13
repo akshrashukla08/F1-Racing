@@ -1,33 +1,44 @@
-🏎️ F1 — The World of Speed
-My first HTML5 web development project, inspired by Formula 1.
+# 🏎️ F1 — The World of Speed
 
-📌 About
-A simple Formula 1-themed webpage to practice HTML5 fundamentals.
+A Formula 1-themed webpage created as my first HTML5 web development project.
 
-🚀 Features
-F1 introduction
-F1 racing section
-Embedded racing video
-Favourite driver section
-Famous F1 circuits
-Images and multimedia
-External Formula 1 website link
-🛠️ Technologies Used
-HTML5
-📚 HTML Concepts Practiced
-Headings
-Paragraphs
-Images
-Video
-Lists
-Text formatting
-Hyperlinks
-Basic HTML structure
-🔮 Future Improvements
-Add CSS styling
-Make the website responsive
-Add JavaScript interactions
-Rebuild using React
-Eventually convert it into a MERN Stack project
-👨‍💻 Author
-Akshra Shukla
+## 📌 About the Project
+
+This project is a simple Formula 1-themed website developed to practice and understand the fundamentals of HTML5. It showcases different aspects of Formula 1 racing, including drivers, circuits, and racing videos.
+
+## 🚀 Features
+
+- 🏁 Introduction to Formula 1
+- 🏎️ F1 Racing Section
+- 🎥 Embedded Racing Video
+- 🏆 Favourite F1 Driver Section
+- 🛣️ Famous Formula 1 Circuits
+- 🖼️ Images and Multimedia
+- 🔗 External Formula 1 Website Link
+
+## 🛠️ Technologies Used
+
+- HTML5
+
+## 📚 HTML Concepts Practiced
+
+- Basic HTML5 Structure
+- Headings and Paragraphs
+- Images
+- Video Embedding
+- Ordered and Unordered Lists
+- Text Formatting
+- Hyperlinks
+
+## 🔮 Future Improvements
+
+- Add CSS for better styling and layout.
+- Make the website responsive for different screen sizes.
+- Add interactive features using JavaScript.
+- Rebuild the project using React.
+- Eventually transform it into a MERN Stack project.
+
+## 👩‍💻 Author
+
+**Akshra Shukla**
+
